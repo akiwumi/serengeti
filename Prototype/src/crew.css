@@ -1,0 +1,50 @@
+/* The animated crew (src/crew.js). It fills its parent like the wallpaper did: cover, anchored at the bottom. */
+.crew-rig {
+  position: absolute; inset: 0; overflow: hidden; pointer-events: none;
+  background: #00423C; container-type: size;
+}
+.cr-stage {
+  position: absolute; left: 50%; bottom: 0; transform: translateX(-50%);
+  width: max(100cqw, 100cqh * 852 / 1846); aspect-ratio: 852 / 1846;
+}
+.cr-plate { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.cr-l, .cr-title { position: absolute; height: auto; display: block; user-select: none; -webkit-user-select: none; will-change: transform; }
+
+/* idle: each character sways at its own pace */
+.cr-idle .cr-l {
+  animation: cr-sway var(--idle) ease-in-out infinite alternate;
+  animation-delay: calc(var(--lag) * -7);
+}
+@keyframes cr-sway {
+  from { transform: rotate(calc(var(--sway) * var(--dir) * -.7)) translateY(0); }
+  to { transform: rotate(calc(var(--sway) * var(--dir) * .7)) translateY(-.6%); }
+}
+
+/* clock: a squash and hop on every second, swaying left and right like a pendulum */
+.cr-clock .cr-l {
+  animation: cr-tick 2s linear infinite;
+  animation-delay: calc(var(--sync) + var(--lag));
+}
+@keyframes cr-tick {
+  0% { transform: rotate(calc(var(--sway) * var(--dir) * -1)) scale(1, 1); animation-timing-function: ease-out; }
+  6% { transform: rotate(calc(var(--sway) * var(--dir) * -1)) scale(1.035, .965); animation-timing-function: ease-out; }
+  18% { transform: rotate(calc(var(--sway) * var(--dir) * -.3)) translateY(-1.6%) scale(.985, 1.025); animation-timing-function: ease-in; }
+  34% { transform: rotate(calc(var(--sway) * var(--dir))) translateY(0) scale(1, 1); }
+  50% { transform: rotate(calc(var(--sway) * var(--dir))) scale(1, 1); animation-timing-function: ease-out; }
+  56% { transform: rotate(calc(var(--sway) * var(--dir))) scale(1.035, .965); animation-timing-function: ease-out; }
+  68% { transform: rotate(calc(var(--sway) * var(--dir) * .3)) translateY(-1.6%) scale(.985, 1.025); animation-timing-function: ease-in; }
+  84% { transform: rotate(calc(var(--sway) * var(--dir) * -1)) translateY(0) scale(1, 1); }
+  100% { transform: rotate(calc(var(--sway) * var(--dir) * -1)) scale(1, 1); }
+}
+
+/* a paused timer: everyone holds still mid-sway */
+.cr-paused .cr-l { animation-play-state: paused; }
+.cr-still .cr-l { animation: none; }
+
+/* the start screen title floats gently */
+.cr-title { animation: cr-float 4s ease-in-out infinite alternate; }
+@keyframes cr-float { to { transform: translateY(-2.5%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .crew-rig .cr-l, .crew-rig .cr-title { animation: none !important; }
+}

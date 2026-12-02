@@ -1,0 +1,18 @@
+{
+  "firstStation": { "blocks": 3, "days": 2, "minutes": 45 },
+  "extraStation": { "blocks": 3 },
+  "rover": { "rank": 3 },
+  "boat": {
+    "region": "west",
+    "blocks": 2,
+    "patrols": ["Grumeti hippo census", "Crocodile bank watch"]
+  },
+  "plots": {
+    "seronera": [{ "id": "camp", "label": "Seronera field camp", "x": 14, "z": -10 }],
+    "moru": [{ "id": "camp", "label": "Moru field camp", "x": 14, "z": -10 }],
+    "south": [{ "id": "camp", "label": "Ndutu field camp", "x": 14, "z": -10 }],
+    "west": [{ "id": "camp", "label": "Grumeti field camp", "x": 14, "z": -10 }],
+    "lobo": [{ "id": "camp", "label": "Lobo field camp", "x": 14, "z": -10 }],
+    "north": [{ "id": "camp", "label": "Mara field camp", "x": 14, "z": -10 }]
+  }
+}

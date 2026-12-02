@@ -1,0 +1,808 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0FFEDE7C3827737DA514015B /* StudyShield.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF91FA06A861361EF5B30C30 /* StudyShield.swift */; };
+		16CCD1021FB2D77078E4D0E0 /* StudyDeepLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D249599BD4F9E0F40B90C85 /* StudyDeepLinks.swift */; };
+		27405074C4B52991B1F8F812 /* StudyNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1F969407BD43AFE2794611A /* StudyNotifications.swift */; };
+		3E2F0E91E8F8F47E5BCC70CA /* StudySync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CBDB0E50606C27C9D5E4563 /* StudySync.swift */; };
+		4207A6FD81CE53D72D8E1148 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4DB6C2337B7A2FA7F59E2985 /* Foundation.framework */; };
+		4578B8E0D44B712304953686 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4DB6C2337B7A2FA7F59E2985 /* Foundation.framework */; };
+		5BBF8CE5843CEFACAC7FBFFF /* NextBlockWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD97B09CB91C7BD69664B938 /* NextBlockWidget.swift */; };
+		5E0E00000000000000000001 /* SerengetiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E0E00000000000000000004 /* SerengetiApp.swift */; };
+		5E0E00000000000000000002 /* Prototype in Resources */ = {isa = PBXBuildFile; fileRef = 5E0E00000000000000000005 /* Prototype */; };
+		5E0E00000000000000000030 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5E0E00000000000000000031 /* Assets.xcassets */; };
+		5E0E00000000000000000032 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 5E0E00000000000000000033 /* LaunchScreen.storyboard */; };
+		5E0E00000000000000000040 /* StudyRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E0E00000000000000000140 /* StudyRepository.swift */; };
+		60041A0528B58CDD09C04B78 /* FocusActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9C09A23BE488CE319842887 /* FocusActivityAttributes.swift */; };
+		708F9C41173A7B5B407BDBF2 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4DB6C2337B7A2FA7F59E2985 /* Foundation.framework */; };
+		839C1DEE0777C2D028145669 /* StudyCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 140DB7C4A68691D1157241ED /* StudyCalendar.swift */; };
+		84F18CD8D22838B731B1A941 /* StudyCoPatrol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741ED0D5D707273409824981 /* StudyCoPatrol.swift */; };
+		8627B12923B4339B69A7E362 /* StudyMaterials.swift in Sources */ = {isa = PBXBuildFile; fileRef = F772B4A0BA7D6FC33FE5A66A /* StudyMaterials.swift */; };
+		92E4AE93121B88F7661A6CC4 /* FocusLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BFA80B716D440675436591 /* FocusLiveActivity.swift */; };
+		946A39D1DDD08EB4733073A6 /* FocusCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87DB6E22C1493AABBC493557 /* FocusCoordinator.swift */; };
+		952880C41CA1DDF2DD3E74B7 /* SerengetiWidgets.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = F59350B51F51FE00612824F8 /* SerengetiWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9B5619FD77310BA43B39ADA7 /* StudyActivityMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3A28230E85EAB68E16F17D1 /* StudyActivityMonitor.swift */; };
+		9B8C5E79A89B755C761002E9 /* StudyNavigationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E3C55720BD0700B16FBC596 /* StudyNavigationTests.swift */; };
+		AA559BC6E2782A6244B65550 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4DB6C2337B7A2FA7F59E2985 /* Foundation.framework */; };
+		CE131BB1C2A710876D66D773 /* StudyRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36457F063C4D98B605511B93 /* StudyRepositoryTests.swift */; };
+		EBF89099504893B23E47B3E9 /* FocusActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9C09A23BE488CE319842887 /* FocusActivityAttributes.swift */; };
+		F06D62248AB6A1AC36782A3E /* SerengetiActivityMonitor.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 035F94F18D9D3A8B4DF570C5 /* SerengetiActivityMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0E8DDEEF618506AA5BD09322 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5E0E0000000000000000000F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 273C5607648FAF7BF75F212D;
+			remoteInfo = SerengetiWidgets;
+		};
+		1470B7458723F6413E080DB0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5E0E0000000000000000000F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5E0E0000000000000000000A;
+			remoteInfo = Serengeti;
+		};
+		5109C8634D6FB8FDA4F3D58C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5E0E0000000000000000000F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5E0E0000000000000000000A;
+			remoteInfo = Serengeti;
+		};
+		D3768802E6512BE90B9561EC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5E0E0000000000000000000F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 429DBD1D7AA1E64254A1FD9A;
+			remoteInfo = SerengetiActivityMonitor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		39CDE8BF2E8E69457DA01C94 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				952880C41CA1DDF2DD3E74B7 /* SerengetiWidgets.appex in Embed App Extensions */,
+				F06D62248AB6A1AC36782A3E /* SerengetiActivityMonitor.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		035F94F18D9D3A8B4DF570C5 /* SerengetiActivityMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SerengetiActivityMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		140DB7C4A68691D1157241ED /* StudyCalendar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StudyCalendar.swift; sourceTree = "<group>"; };
+		36457F063C4D98B605511B93 /* StudyRepositoryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StudyRepositoryTests.swift; sourceTree = "<group>"; };
+		397658706481FB269D1BBE9D /* SerengetiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SerengetiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CBDB0E50606C27C9D5E4563 /* StudySync.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StudySync.swift; sourceTree = "<group>"; };
+		4DB6C2337B7A2FA7F59E2985 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		5E0E00000000000000000003 /* Serengeti.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Serengeti.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E0E00000000000000000004 /* SerengetiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SerengetiApp.swift; sourceTree = "<group>"; };
+		5E0E00000000000000000005 /* Prototype */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Prototype; path = ../Prototype; sourceTree = SOURCE_ROOT; };
+		5E0E00000000000000000031 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5E0E00000000000000000033 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		5E0E00000000000000000140 /* StudyRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyRepository.swift; sourceTree = "<group>"; };
+		72EAFBCB30FFCB535E12E618 /* SerengetiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SerengetiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		741ED0D5D707273409824981 /* StudyCoPatrol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StudyCoPatrol.swift; sourceTree = "<group>"; };
+		87DB6E22C1493AABBC493557 /* FocusCoordinator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FocusCoordinator.swift; sourceTree = "<group>"; };
+		8D249599BD4F9E0F40B90C85 /* StudyDeepLinks.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StudyDeepLinks.swift; sourceTree = "<group>"; };
+		8E3C55720BD0700B16FBC596 /* StudyNavigationTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StudyNavigationTests.swift; sourceTree = "<group>"; };
+		B3A28230E85EAB68E16F17D1 /* StudyActivityMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StudyActivityMonitor.swift; sourceTree = "<group>"; };
+		C1F969407BD43AFE2794611A /* StudyNotifications.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StudyNotifications.swift; sourceTree = "<group>"; };
+		D9C09A23BE488CE319842887 /* FocusActivityAttributes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FocusActivityAttributes.swift; sourceTree = "<group>"; };
+		DD97B09CB91C7BD69664B938 /* NextBlockWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NextBlockWidget.swift; sourceTree = "<group>"; };
+		DF91FA06A861361EF5B30C30 /* StudyShield.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StudyShield.swift; sourceTree = "<group>"; };
+		E5BFA80B716D440675436591 /* FocusLiveActivity.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FocusLiveActivity.swift; sourceTree = "<group>"; };
+		F59350B51F51FE00612824F8 /* SerengetiWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SerengetiWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F772B4A0BA7D6FC33FE5A66A /* StudyMaterials.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StudyMaterials.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2B2B52F75C59E0EFEDAB70FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4207A6FD81CE53D72D8E1148 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E0E00000000000000000006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E5AE7325FDA86092654A25D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				708F9C41173A7B5B407BDBF2 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		930CB2D4E73D813D47C562A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4578B8E0D44B712304953686 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CBA3B48E40415DEBA458E985 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA559BC6E2782A6244B65550 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		109CCB98A595437B69E0E78E /* SerengetiWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				D9C09A23BE488CE319842887 /* FocusActivityAttributes.swift */,
+				E5BFA80B716D440675436591 /* FocusLiveActivity.swift */,
+				DD97B09CB91C7BD69664B938 /* NextBlockWidget.swift */,
+			);
+			name = SerengetiWidgets;
+			path = SerengetiWidgets;
+			sourceTree = "<group>";
+		};
+		45EA14D95DBB51EC7E0C29CD /* SerengetiActivityMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				B3A28230E85EAB68E16F17D1 /* StudyActivityMonitor.swift */,
+			);
+			name = SerengetiActivityMonitor;
+			path = SerengetiActivityMonitor;
+			sourceTree = "<group>";
+		};
+		58E3CFFF53FD4EF4DCFBEC4C /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				4DB6C2337B7A2FA7F59E2985 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		5E0E00000000000000000007 = {
+			isa = PBXGroup;
+			children = (
+				5E0E00000000000000000008 /* Serengeti */,
+				5E0E00000000000000000005 /* Prototype */,
+				5E0E00000000000000000009 /* Products */,
+				109CCB98A595437B69E0E78E /* SerengetiWidgets */,
+				BCB75BC289E2717DA4B8E197 /* Frameworks */,
+				E1B4456422D645D8F7D622B3 /* SerengetiTests */,
+				DEC2B3BA9CF1D54EBC18C9AD /* SerengetiUITests */,
+				45EA14D95DBB51EC7E0C29CD /* SerengetiActivityMonitor */,
+			);
+			sourceTree = "<group>";
+		};
+		5E0E00000000000000000008 /* Serengeti */ = {
+			isa = PBXGroup;
+			children = (
+				5E0E00000000000000000004 /* SerengetiApp.swift */,
+				5E0E00000000000000000140 /* StudyRepository.swift */,
+				5E0E00000000000000000031 /* Assets.xcassets */,
+				5E0E00000000000000000033 /* LaunchScreen.storyboard */,
+				87DB6E22C1493AABBC493557 /* FocusCoordinator.swift */,
+				140DB7C4A68691D1157241ED /* StudyCalendar.swift */,
+				8D249599BD4F9E0F40B90C85 /* StudyDeepLinks.swift */,
+				F772B4A0BA7D6FC33FE5A66A /* StudyMaterials.swift */,
+				C1F969407BD43AFE2794611A /* StudyNotifications.swift */,
+				4CBDB0E50606C27C9D5E4563 /* StudySync.swift */,
+				DF91FA06A861361EF5B30C30 /* StudyShield.swift */,
+				741ED0D5D707273409824981 /* StudyCoPatrol.swift */,
+			);
+			path = Serengeti;
+			sourceTree = "<group>";
+		};
+		5E0E00000000000000000009 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5E0E00000000000000000003 /* Serengeti.app */,
+				F59350B51F51FE00612824F8 /* SerengetiWidgets.appex */,
+				397658706481FB269D1BBE9D /* SerengetiTests.xctest */,
+				72EAFBCB30FFCB535E12E618 /* SerengetiUITests.xctest */,
+				035F94F18D9D3A8B4DF570C5 /* SerengetiActivityMonitor.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BCB75BC289E2717DA4B8E197 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				58E3CFFF53FD4EF4DCFBEC4C /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DEC2B3BA9CF1D54EBC18C9AD /* SerengetiUITests */ = {
+			isa = PBXGroup;
+			children = (
+				8E3C55720BD0700B16FBC596 /* StudyNavigationTests.swift */,
+			);
+			name = SerengetiUITests;
+			path = SerengetiUITests;
+			sourceTree = "<group>";
+		};
+		E1B4456422D645D8F7D622B3 /* SerengetiTests */ = {
+			isa = PBXGroup;
+			children = (
+				36457F063C4D98B605511B93 /* StudyRepositoryTests.swift */,
+			);
+			name = SerengetiTests;
+			path = SerengetiTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		273C5607648FAF7BF75F212D /* SerengetiWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1755D9E7349B62612A5F33D5 /* Build configuration list for PBXNativeTarget "SerengetiWidgets" */;
+			buildPhases = (
+				22341C1CF37220FADA1E5C44 /* Sources */,
+				CBA3B48E40415DEBA458E985 /* Frameworks */,
+				2CEE50D2A01ED8E03E85E5FE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SerengetiWidgets;
+			productName = SerengetiWidgets;
+			productReference = F59350B51F51FE00612824F8 /* SerengetiWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		429DBD1D7AA1E64254A1FD9A /* SerengetiActivityMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9D15EDFB4E3047F85B6D50DE /* Build configuration list for PBXNativeTarget "SerengetiActivityMonitor" */;
+			buildPhases = (
+				C6ECA0B230E8F95D3D5B447D /* Sources */,
+				2B2B52F75C59E0EFEDAB70FB /* Frameworks */,
+				3640530D0219CA0C51F3811D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SerengetiActivityMonitor;
+			productName = SerengetiActivityMonitor;
+			productReference = 035F94F18D9D3A8B4DF570C5 /* SerengetiActivityMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		5E0E0000000000000000000A /* Serengeti */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5E0E0000000000000000000D /* Build configuration list for PBXNativeTarget "Serengeti" */;
+			buildPhases = (
+				5E0E0000000000000000000B /* Sources */,
+				5E0E00000000000000000006 /* Frameworks */,
+				5E0E0000000000000000000C /* Resources */,
+				39CDE8BF2E8E69457DA01C94 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F87CCF2A3539C611D99E4364 /* PBXTargetDependency */,
+				4AB8C69FB8B375EFB295F519 /* PBXTargetDependency */,
+			);
+			name = Serengeti;
+			productName = Serengeti;
+			productReference = 5E0E00000000000000000003 /* Serengeti.app */;
+			productType = "com.apple.product-type.application";
+		};
+		66C8B7BBB100168ED4494509 /* SerengetiUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37E24CF4AE232B75D9380A2B /* Build configuration list for PBXNativeTarget "SerengetiUITests" */;
+			buildPhases = (
+				24B624D4D06772C5D53B26C1 /* Sources */,
+				6E5AE7325FDA86092654A25D /* Frameworks */,
+				C401B7F30992DA652B7C890E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				32B6B7236A5521EF53680840 /* PBXTargetDependency */,
+			);
+			name = SerengetiUITests;
+			productName = SerengetiUITests;
+			productReference = 72EAFBCB30FFCB535E12E618 /* SerengetiUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		68C751D44C0F04AF23BFAC09 /* SerengetiTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 764536682292992D34DB7C69 /* Build configuration list for PBXNativeTarget "SerengetiTests" */;
+			buildPhases = (
+				256E773275230006974C5C53 /* Sources */,
+				930CB2D4E73D813D47C562A7 /* Frameworks */,
+				50BC2AC97BD27AA0DF3E48D5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				112D805BC0ADE2097574ADCA /* PBXTargetDependency */,
+			);
+			name = SerengetiTests;
+			productName = SerengetiTests;
+			productReference = 397658706481FB269D1BBE9D /* SerengetiTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5E0E0000000000000000000F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 5E0E0000000000000000000E /* Build configuration list for PBXProject "Serengeti" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5E0E00000000000000000007;
+			productRefGroup = 5E0E00000000000000000009 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5E0E0000000000000000000A /* Serengeti */,
+				273C5607648FAF7BF75F212D /* SerengetiWidgets */,
+				68C751D44C0F04AF23BFAC09 /* SerengetiTests */,
+				66C8B7BBB100168ED4494509 /* SerengetiUITests */,
+				429DBD1D7AA1E64254A1FD9A /* SerengetiActivityMonitor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2CEE50D2A01ED8E03E85E5FE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3640530D0219CA0C51F3811D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		50BC2AC97BD27AA0DF3E48D5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E0E0000000000000000000C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E0E00000000000000000002 /* Prototype in Resources */,
+				5E0E00000000000000000030 /* Assets.xcassets in Resources */,
+				5E0E00000000000000000032 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C401B7F30992DA652B7C890E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		22341C1CF37220FADA1E5C44 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBF89099504893B23E47B3E9 /* FocusActivityAttributes.swift in Sources */,
+				92E4AE93121B88F7661A6CC4 /* FocusLiveActivity.swift in Sources */,
+				5BBF8CE5843CEFACAC7FBFFF /* NextBlockWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24B624D4D06772C5D53B26C1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B8C5E79A89B755C761002E9 /* StudyNavigationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		256E773275230006974C5C53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE131BB1C2A710876D66D773 /* StudyRepositoryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E0E0000000000000000000B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E0E00000000000000000001 /* SerengetiApp.swift in Sources */,
+				5E0E00000000000000000040 /* StudyRepository.swift in Sources */,
+				946A39D1DDD08EB4733073A6 /* FocusCoordinator.swift in Sources */,
+				839C1DEE0777C2D028145669 /* StudyCalendar.swift in Sources */,
+				16CCD1021FB2D77078E4D0E0 /* StudyDeepLinks.swift in Sources */,
+				8627B12923B4339B69A7E362 /* StudyMaterials.swift in Sources */,
+				27405074C4B52991B1F8F812 /* StudyNotifications.swift in Sources */,
+				60041A0528B58CDD09C04B78 /* FocusActivityAttributes.swift in Sources */,
+				3E2F0E91E8F8F47E5BCC70CA /* StudySync.swift in Sources */,
+				0FFEDE7C3827737DA514015B /* StudyShield.swift in Sources */,
+				84F18CD8D22838B731B1A941 /* StudyCoPatrol.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C6ECA0B230E8F95D3D5B447D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B5619FD77310BA43B39ADA7 /* StudyActivityMonitor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		112D805BC0ADE2097574ADCA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Serengeti;
+			target = 5E0E0000000000000000000A /* Serengeti */;
+			targetProxy = 5109C8634D6FB8FDA4F3D58C /* PBXContainerItemProxy */;
+		};
+		32B6B7236A5521EF53680840 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Serengeti;
+			target = 5E0E0000000000000000000A /* Serengeti */;
+			targetProxy = 1470B7458723F6413E080DB0 /* PBXContainerItemProxy */;
+		};
+		4AB8C69FB8B375EFB295F519 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SerengetiActivityMonitor;
+			target = 429DBD1D7AA1E64254A1FD9A /* SerengetiActivityMonitor */;
+			targetProxy = D3768802E6512BE90B9561EC /* PBXContainerItemProxy */;
+		};
+		F87CCF2A3539C611D99E4364 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SerengetiWidgets;
+			target = 273C5607648FAF7BF75F212D /* SerengetiWidgets */;
+			targetProxy = 0E8DDEEF618506AA5BD09322 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D87F04ABEDB423F5FC21A80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Serengeti/Serengeti.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4NAE5BQ7UU;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SerengetiWidgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eugeneakiwumi.serengeti.widgets;
+				PRODUCT_NAME = SerengetiWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1AB84E19379C953604E1CD4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eugeneakiwumi.serengeti.serengetiuitests;
+				PRODUCT_NAME = SerengetiUITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Serengeti;
+			};
+			name = Debug;
+		};
+		3F8492621B84CAEC37CF526F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eugeneakiwumi.serengeti.serengetiuitests;
+				PRODUCT_NAME = SerengetiUITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Serengeti;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5E0E00000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5E0E00000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5E0E00000000000000000012 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Serengeti/Serengeti.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4NAE5BQ7UU;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Serengeti/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Serengeti;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take a profile photo that your friends see.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				OTHER_LDFLAGS = "-lsqlite3";
+				PRODUCT_BUNDLE_IDENTIFIER = com.eugeneakiwumi.serengeti;
+				PRODUCT_NAME = Serengeti;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5E0E00000000000000000013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Serengeti/Serengeti.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4NAE5BQ7UU;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Serengeti/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Serengeti;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take a profile photo that your friends see.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				OTHER_LDFLAGS = "-lsqlite3";
+				PRODUCT_BUNDLE_IDENTIFIER = com.eugeneakiwumi.serengeti;
+				PRODUCT_NAME = Serengeti;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8C247552F9224DCE4EDE2177 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Serengeti/Serengeti.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4NAE5BQ7UU;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SerengetiActivityMonitor/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.eugeneakiwumi.serengeti.activity-monitor";
+				PRODUCT_NAME = SerengetiActivityMonitor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		96781C723B34A2DE6290116F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eugeneakiwumi.serengeti.serengetitests;
+				PRODUCT_NAME = SerengetiTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Serengeti.app/Serengeti";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA00E455D056E87A6F395BBC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eugeneakiwumi.serengeti.serengetitests;
+				PRODUCT_NAME = SerengetiTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Serengeti.app/Serengeti";
+			};
+			name = Debug;
+		};
+		B7049C189456E25DA28E6660 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Serengeti/Serengeti.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4NAE5BQ7UU;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SerengetiActivityMonitor/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.eugeneakiwumi.serengeti.activity-monitor";
+				PRODUCT_NAME = SerengetiActivityMonitor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		EA6BBD4032BC7053405E8DAE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Serengeti/Serengeti.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4NAE5BQ7UU;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SerengetiWidgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eugeneakiwumi.serengeti.widgets;
+				PRODUCT_NAME = SerengetiWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1755D9E7349B62612A5F33D5 /* Build configuration list for PBXNativeTarget "SerengetiWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA6BBD4032BC7053405E8DAE /* Release */,
+				0D87F04ABEDB423F5FC21A80 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		37E24CF4AE232B75D9380A2B /* Build configuration list for PBXNativeTarget "SerengetiUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F8492621B84CAEC37CF526F /* Release */,
+				1AB84E19379C953604E1CD4C /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5E0E0000000000000000000D /* Build configuration list for PBXNativeTarget "Serengeti" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E0E00000000000000000012 /* Debug */,
+				5E0E00000000000000000013 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5E0E0000000000000000000E /* Build configuration list for PBXProject "Serengeti" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E0E00000000000000000010 /* Debug */,
+				5E0E00000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		764536682292992D34DB7C69 /* Build configuration list for PBXNativeTarget "SerengetiTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96781C723B34A2DE6290116F /* Release */,
+				AA00E455D056E87A6F395BBC /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9D15EDFB4E3047F85B6D50DE /* Build configuration list for PBXNativeTarget "SerengetiActivityMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C247552F9224DCE4EDE2177 /* Release */,
+				B7049C189456E25DA28E6660 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5E0E0000000000000000000F /* Project object */;
+}

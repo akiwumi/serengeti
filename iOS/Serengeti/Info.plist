@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>com.eugeneakiwumi.serengeti.study</string>
+            <key>CFBundleURLSchemes</key>
+            <array><string>serengeti-study</string></array>
+        </dict>
+    </array>
+    <key>NSSupportsLiveActivities</key>
+    <true/>
+    <key>StudyCloudContainer</key>
+    <string>$(SERENGETI_CLOUD_CONTAINER)</string>
+    <key>StudyShieldEnabled</key>
+    <string>$(SERENGETI_SHIELD_ENABLED)</string>
+    <key>StudyCoPatrolURL</key>
+    <string>$(SERENGETI_COPATROL_URL)</string>
+    <key>NSAlarmKitUsageDescription</key>
+    <string>When a focus session ends, Serengeti shows an alert on your Lock Screen that takes you back to the app.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>See when you’re busy before proposing changes to your study plan. Serengeti saves only busy time intervals.</string>
+</dict>
+</plist>

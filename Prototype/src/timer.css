@@ -1,0 +1,227 @@
+/* Focus timer: a ticked dial on warm paper, a proverb in script, the reserve below. */
+/* The ranger-and-animals wallpaper sits behind the timer; the clock lives in its open teal sky. */
+#study-shell.field-immersive:has(.ft) { background: #00423C url("../assets/wallpaper.jpg") center bottom / cover no-repeat; overflow: hidden; }
+/* the animated crew fills the whole screen behind the timer and behind the focus lock */
+.ft > .crew-rig { position: fixed; z-index: -1; }
+.ft-lock > .crew-rig { z-index: -1; }
+.ft, .ft * { touch-action: manipulation; }
+.ft {
+  --ft-ink: #2C1B11;
+  --ft-muted: #7A6455;
+  --ft-terra: #C0623A;
+  --ft-paper: #FBF4E6;
+  position: relative; isolation: isolate;
+  min-height: 100%; height: 100%;
+  display: flex; flex-direction: column;
+  color: var(--ft-ink);
+  overflow: hidden;
+}
+.ft.ft-break { --ft-terra: #6F8A4C; }
+.ft > :not(.ft-lock) { transition: transform .5s cubic-bezier(.4,0,.2,1), filter .5s ease, opacity .5s ease; }
+
+.ft-proverb {
+  position: relative; z-index: 2; margin: 10px 20px 0; text-align: center;
+  font: 400 clamp(1.7rem, 8vw, 2.3rem)/1.05 "Snell Roundhand", "Savoye LET", "Apple Chancery", "Segoe Script", cursive;
+  color: var(--ft-terra);
+}
+.ft-proverb small { display: block; margin-top: 4px; font: italic .82rem Georgia, serif; color: var(--ft-muted); }
+
+.ft-top {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+  padding: calc(env(safe-area-inset-top) + 14px) max(18px, env(safe-area-inset-right)) 0 max(20px, env(safe-area-inset-left));
+}
+#study-shell .ft-top h1 { font: 700 1.3rem Georgia, serif; margin: 0; }
+.ft-top small { display: block; color: var(--ft-muted); font: italic .88rem Georgia, serif; margin-top: 2px; }
+
+#study-shell .ft button { font: inherit; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+#study-shell .ft .ft-round {
+  flex: none; width: 46px; height: 46px; min-height: 0; padding: 0; border: 0; border-radius: 50%;
+  display: grid; place-items: center;
+  background: rgba(234, 215, 196, .7); color: var(--ft-ink);
+}
+#study-shell .ft .ft-round.dark { background: var(--ft-ink); color: #FBF4E6; }
+.ft-round svg { width: 20px; height: 20px; }
+
+/* dial */
+.ft-dial { position: relative; flex: none; width: min(80vw, 40svh, 340px); aspect-ratio: 1; margin: 4px auto 0; }
+.ft-dial > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.ft-track { fill: none; stroke: #EFDFD0; stroke-width: 9; }
+.ft-arc { fill: none; stroke: var(--ft-terra); stroke-width: 9; stroke-linecap: round; stroke-dasharray: 1000; stroke-dashoffset: 1000; transition: stroke-dashoffset 1s linear; }
+.ft-ticks line { stroke: #CDB8A2; stroke-width: 1.4; stroke-linecap: round; }
+.ft-ticks line.long { stroke: #9C8670; stroke-width: 2.6; }
+.ft-knob { fill: #FFFDF7; stroke: var(--ft-terra); stroke-width: 5; filter: drop-shadow(0 2px 3px rgba(44,27,17,.25)); }
+#ft-knob { transition: transform 1s linear; }
+.ft-face { position: absolute; inset: 17%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 2px; }
+.ft-label { font: 700 .72rem system-ui; letter-spacing: .12em; text-transform: uppercase; color: var(--ft-muted); }
+.ft-clock {
+  display: block;
+  font: 700 clamp(3.6rem, 19vw, 5.4rem)/.95 "DIN Condensed", "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", system-ui, sans-serif;
+  letter-spacing: .01em; font-variant-numeric: tabular-nums; color: var(--ft-ink);
+  margin-top: 4px;
+}
+.ft-task { font: 600 1rem Georgia, serif; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-top: 2px; }
+.ft-sound { display: flex; flex-direction: column; align-items: center; gap: 6px; margin-top: 2px; }
+.ft-sound > small { color: var(--ft-muted); font-size: .78rem; }
+.ft-player { display: flex; align-items: center; gap: 14px; }
+#study-shell .ft-player button { width: 34px; height: 34px; min-height: 0; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--ft-ink); display: grid; place-items: center; }
+#study-shell .ft-player .ft-play { width: 46px; height: 46px; background: #F3D3C2; color: var(--ft-terra); }
+.ft-player svg { width: 16px; height: 16px; }
+.ft-player .ft-play svg { width: 20px; height: 20px; }
+
+/* the reserve, bleeding off the bottom */
+.ft-scene {
+  position: relative; flex: 1; min-height: 30svh; margin: -8svh 0 0;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 22%); mask-image: linear-gradient(180deg, transparent 0, #000 22%);
+}
+.ft-scene img { position: absolute; display: block; }
+.ft-valley { inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 84%; }
+.ft-ranger { right: 7%; bottom: calc(env(safe-area-inset-bottom) + 138px); height: 40%; max-height: 200px; object-fit: contain; }
+.ft-calf { right: 30%; bottom: calc(env(safe-area-inset-bottom) + 132px); height: 34%; max-height: 160px; object-fit: contain; }
+
+/* floating card with the options */
+.ft-card {
+  position: absolute; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom) + 12px);
+  display: grid; gap: 10px; padding: 12px;
+  background: rgba(255, 250, 240, .94); border-radius: 24px;
+  box-shadow: 0 12px 34px rgba(62, 36, 24, .2);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  max-width: 34rem; margin-inline: auto;
+}
+.ft-card-row { display: flex; align-items: center; gap: 10px; }
+.ft-where { flex: 1; min-width: 0; padding-left: 4px; }
+.ft-where strong { display: block; font: 700 .95rem Georgia, serif; }
+.ft-where small { color: var(--ft-muted); font-size: .8rem; }
+#study-shell .ft .ft-btn {
+  flex: 1; min-height: 52px; border-radius: 16px; padding: 0 12px;
+  border: 1.5px solid rgba(44, 27, 17, .22); background: transparent; color: var(--ft-ink);
+  font: 700 1rem system-ui;
+}
+#study-shell .ft .ft-btn.ft-main { background: var(--ft-ink); border-color: var(--ft-ink); color: #FBF4E6; }
+#study-shell .ft .ft-btn:active { transform: translateY(1px); }
+.ft #shield-actions { display: grid; gap: 6px; }
+.ft #shield-actions button { width: 100%; }
+.ft-shield { margin: 0; font-size: .8rem; color: var(--ft-muted); text-align: center; }
+
+/* focus lock: everything but the clock and its options goes dark */
+.ft-lock {
+  position: fixed; inset: 0; z-index: 50;
+  display: flex; flex-direction: column; align-items: center;
+  padding: calc(env(safe-area-inset-top) + 9svh) 20px calc(env(safe-area-inset-bottom) + 18px);
+  color: #FBF4E6;
+  opacity: 0; transform: scale(1.04);
+  transition: opacity .45s ease, transform .55s cubic-bezier(.2,.8,.2,1);
+  pointer-events: none;
+}
+.ft-lock[hidden] { display: none; }
+.ft-locked .ft-lock { opacity: 1; transform: none; pointer-events: auto; }
+.ft-locked > :not(.ft-lock) { transform: scale(.9); filter: brightness(.3) blur(8px); opacity: 0; }
+.ft-lock-time { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.ft-lock-clock {
+  font: 600 clamp(5rem, 27vw, 7.5rem)/.9 "DIN Condensed", "Avenir Next Condensed", "Arial Narrow", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums; letter-spacing: .01em;
+  color: #FFF4E2; text-shadow: 0 2px 24px rgba(6, 28, 26, .6);
+}
+.ft-lock-time span { text-shadow: 0 1px 10px rgba(6, 28, 26, .7); color: rgba(251, 244, 230, .85); font: 600 1rem Georgia, serif; }
+.ft-widget {
+  width: min(100%, 26rem); margin-top: auto;
+  padding: 16px; border-radius: 26px;
+  background: rgba(24, 16, 11, .62); border: 1px solid rgba(251, 244, 230, .16);
+  -webkit-backdrop-filter: blur(22px) saturate(1.2); backdrop-filter: blur(22px) saturate(1.2);
+  animation: ft-widget-in .6s .15s cubic-bezier(.2,.8,.2,1) both;
+}
+.ft-locked .ft-widget { animation-play-state: running; }
+@keyframes ft-widget-in { from { transform: translateY(40px); opacity: 0; } }
+.ft-widget-top { display: flex; align-items: center; gap: 12px; }
+.ft-thumb { flex: none; width: 48px; height: 48px; border-radius: 14px; background: #E2B867; overflow: hidden; position: relative; }
+.ft-thumb img { position: absolute; width: 118px; left: 50%; bottom: -4px; transform: translateX(-50%); }
+.ft-widget-top strong { display: block; font: 700 1rem system-ui; }
+.ft-widget-top small { color: rgba(251, 244, 230, .65); }
+.ft-widget-bar { height: 6px; border-radius: 3px; background: rgba(251, 244, 230, .16); margin: 14px 0; overflow: hidden; }
+.ft-widget-bar i { display: block; height: 100%; width: 0; background: #E8B04A; border-radius: inherit; transition: width 1s linear; }
+.ft-widget-actions { display: flex; gap: 10px; }
+#study-shell .ft-lock .ft-btn { border-color: rgba(251, 244, 230, .3); color: #FBF4E6; }
+#study-shell .ft-lock .ft-btn.ft-main { background: #FBF4E6; border-color: #FBF4E6; color: #2C1B11; }
+.ft-lock-note { margin: 12px 0 4px; padding: 6px 12px; border-radius: 12px; background: rgba(24, 16, 11, .5); text-align: center; color: rgba(251, 244, 230, .8); font-size: .82rem; line-height: 1.45; }
+#study-shell .ft .ft-unlock { border: 0; background: rgba(24, 16, 11, .5); border-radius: 999px; padding: 0 16px; color: rgba(251, 244, 230, .8); min-height: 44px; font: 600 .9rem system-ui; text-decoration: underline; text-underline-offset: 3px; }
+#study-shell .ft :is(button):focus-visible { outline: 3px solid #E8B04A; outline-offset: 3px; }
+
+@media (max-height: 700px) {
+  .ft-dial { width: min(72vw, 36svh); }
+  .ft-sound > small { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ft > *, .ft-lock, .ft-widget, .ft-arc, #ft-knob, .ft-widget-bar i { transition: none !important; animation: none !important; }
+}
+
+/* ---- wallpaper theme: light type on the teal sky ---- */
+.ft { --ft-ink: #FFF4E2; --ft-muted: rgba(255, 244, 226, .72); --ft-terra: #F0B65A; color: #FFF4E2; }
+.ft.ft-break { --ft-terra: #B9D88A; }
+.ft-top-actions { display: flex; gap: 8px; }
+#study-shell .ft .ft-round { background: rgba(255, 244, 226, .14); color: #FFF4E2; box-shadow: inset 0 0 0 1.5px rgba(255, 244, 226, .3); }
+.ft-dial { width: min(66vw, 29svh, 290px); }
+.ft-track { stroke: rgba(255, 244, 226, .16); }
+.ft-ticks line { stroke: rgba(255, 244, 226, .3); }
+.ft-ticks line.long { stroke: rgba(255, 244, 226, .6); }
+.ft-knob { fill: #FFF4E2; }
+.ft-clock { color: #FFF4E2; text-shadow: 0 2px 18px rgba(6, 28, 26, .45); font-size: clamp(3rem, 15vw, 4.6rem); }
+#study-shell .ft-player button { color: #FFF4E2; }
+#study-shell .ft-player .ft-play { background: rgba(255, 244, 226, .16); color: #F0B65A; }
+.ft-proverb { margin-top: 4px; font-size: clamp(1.35rem, 6vw, 1.8rem); text-shadow: 0 2px 12px rgba(6, 28, 26, .7); }
+.ft-proverb small { color: rgba(255, 244, 226, .8); }
+/* the options card stays paper so the buttons read clearly over the art */
+.ft-card { --ft-ink: #2C1B11; --ft-muted: #7A6455; color: #2C1B11; padding: 10px; }
+#study-shell .ft .ft-card .ft-btn { color: #2C1B11; border-color: rgba(44, 27, 17, .22); }
+#study-shell .ft .ft-card .ft-btn.ft-main { background: #2C1B11; border-color: #2C1B11; color: #FBF4E6; }
+.ft-card .ft-shield { color: #7A6455; }
+#study-shell .ft-lock .ft-btn { color: #FBF4E6; border-color: rgba(251, 244, 230, .3); background: transparent; }
+#study-shell .ft-lock .ft-btn.ft-main { background: #FBF4E6; border-color: #FBF4E6; color: #2C1B11; }
+#study-shell .ft .ft-top h1, #study-shell .ft .ft-task { color: #FFF4E2; }
+#study-shell .ft .ft-top small { color: rgba(255, 244, 226, .75); }
+.ft-dial { width: min(72vw, 32svh, 300px); }
+.ft-face { inset: 14%; gap: 0; }
+.ft-task { font-size: .92rem; }
+.ft-sound > small { font-size: .72rem; }
+.ft-proverb { text-shadow: 0 1px 2px rgba(6, 28, 26, .8), 0 2px 14px rgba(6, 28, 26, .8); }
+/* the proverb sits under the heading so the art stays clear */
+#study-shell .ft-top .ft-proverb { margin: 2px 0 0; text-align: left; font-size: 1.25rem; line-height: 1.05; color: #F0B65A; text-shadow: 0 1px 8px rgba(6, 28, 26, .6); }
+#study-shell .ft-top .ft-proverb small { font-size: .78rem; margin-top: 1px; }
+/* keep the dial inside the open sky above the crew on every phone */
+.ft-dial { width: min(60vw, 25svh, 240px); margin-top: 2px; }
+.ft-clock { font-size: clamp(2.7rem, 13vw, 3.6rem); }
+.ft-label { font-size: .62rem; }
+.ft-task { font-size: .82rem; }
+#study-shell .ft-player .ft-play { width: 38px; height: 38px; }
+#study-shell .ft-player button { width: 28px; height: 28px; }
+.ft-player { gap: 10px; }
+
+/* ---- minimal controls: small cards that fade back while focus runs (src/today.js quietSoon) ---- */
+.ft-quiet { transition: opacity .15s ease; }
+.ft-quiet.faded { transition-duration: .6s; }
+.ft-quiet.faded { opacity: .55; cursor: pointer; }
+/* faded buttons stay tappable */
+.ft-card.ft-quiet {
+  left: 50%; right: auto; transform: translateX(-50%);
+  width: min(18.5rem, calc(100% - 32px)); padding: 6px; gap: 6px; border-radius: 18px;
+  background: rgba(255, 250, 240, .9); box-shadow: 0 8px 22px rgba(6, 28, 26, .25);
+}
+.ft-card.ft-quiet .ft-card-row { gap: 6px; }
+#study-shell .ft .ft-card .ft-btn { min-height: 42px; border-radius: 13px; font-size: .92rem; padding: 0 10px; }
+.ft-widget.ft-quiet { width: min(18.5rem, 100%); padding: 8px; border-radius: 18px; background: rgba(24, 16, 11, .5); }
+.ft-widget.ft-quiet .ft-widget-bar { height: 4px; margin: 2px 4px 6px; }
+.ft-widget-end { display: block; text-align: center; font-size: .75rem; color: rgba(251, 244, 230, .72); margin-bottom: 6px; }
+.ft-widget.ft-quiet .ft-widget-actions { gap: 6px; }
+#study-shell .ft-lock .ft-widget .ft-btn { min-height: 40px; border-radius: 12px; font-size: .9rem; padding: 0 10px; }
+#study-shell .ft .ft-unlock { margin-top: 10px; min-height: 36px; font-size: .8rem; background: rgba(24, 16, 11, .35); }
+/* after its first slide-in the lock card only fades, so the buttons never move under a finger */
+.ft-widget.ft-quiet.faded, .ft-widget.ft-quiet.woken { animation: none; }
+
+/* ---- the timer screen's controls: the lock screen card, docked at the bottom ---- */
+.ft-widget.ft-dock {
+  position: absolute; z-index: 2; left: 0; right: 0; margin: 0 auto;
+  bottom: calc(env(safe-area-inset-bottom) + 18px);
+  width: min(18.5rem, calc(100% - 32px)); animation: none;
+}
+#study-shell .ft .ft-dock .ft-btn { min-height: 40px; border-radius: 12px; font-size: .9rem; padding: 0 10px; background: transparent; border-color: rgba(251, 244, 230, .3); color: #FBF4E6; }
+#study-shell .ft .ft-dock .ft-btn.ft-main { background: #FBF4E6; border-color: #FBF4E6; color: #2C1B11; }
+.ft-dock #shield-actions { margin-top: 6px; }
+.ft-dock .ft-shield { color: rgba(251, 244, 230, .75); }

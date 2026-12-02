@@ -1,0 +1,150 @@
+:root {
+  --study-bg: #f5eee0;
+  --study-paper: #fffaf0;
+  --study-forest: #293d2d;
+  --study-muted: #645e50;
+  --study-line: #ded3be;
+  /* The tab bar is gone: the old dock (menu + timer) and friends strip are the navigation again. */
+  --study-nav: 0px;
+}
+#study-shell {
+  position: fixed;
+  inset: 0 0 var(--study-nav);
+  z-index: 20;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--study-bg);
+  color: var(--study-forest);
+  padding: calc(env(safe-area-inset-top) + 22px) max(env(safe-area-inset-right), 20px) 28px max(env(safe-area-inset-left), 20px);
+  font-size: 1rem;
+  -webkit-overflow-scrolling: touch;
+}
+#study-shell[hidden], #study-nav[hidden], #reserve-shell[hidden] { display: none; }
+#study-nav {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 21;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 4px;
+  min-height: var(--study-nav);
+  padding: 6px 12px env(safe-area-inset-bottom);
+  background: var(--study-paper);
+  border-top: 1px solid var(--study-line);
+}
+#study-nav button {
+  flex: 1;
+  max-width: 15rem;
+  min-height: 46px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--study-muted);
+  font: 650 1rem system-ui, sans-serif;
+}
+#study-nav button[aria-current] { background: #e4e9d8; color: var(--study-forest); }
+#study-shell :is(button,input,select,summary,a):focus-visible, #study-nav button:focus-visible {
+  outline: 3px solid #396344;
+  outline-offset: 3px;
+}
+#study-shell .study-column { width: min(100%, 42rem); margin-inline: auto; }
+#study-shell .study-top { display: flex; justify-content: space-between; gap: .75rem; align-items: baseline; margin-bottom: 1.25rem; }
+#study-shell :is(h1,h2,h3) { font-family: Georgia, serif; line-height: 1.12; color: inherit; margin: 0 0 .45rem; }
+#study-shell h1 { font-size: clamp(1.75rem, 8vw, 3.5rem); margin: 0; overflow-wrap: anywhere; }
+#study-shell h2 { font-size: 1.65rem; }
+#study-shell h3 { font-size: 1.2rem; }
+#study-shell p { margin: .35rem 0 .85rem; }
+#study-shell .study-muted { color: var(--study-muted); }
+#study-shell .study-card {
+  padding: clamp(1rem, 5vw, 1.65rem);
+  margin-bottom: .85rem;
+  background: var(--study-paper);
+  border: 1px solid var(--study-line);
+  border-radius: 19px;
+}
+#study-shell .study-primary {
+  background: var(--study-forest);
+  border-color: var(--study-forest);
+  color: #fffdf4;
+}
+#study-shell .study-primary .study-muted { color: #e2e8d8; }
+#study-shell .study-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+#study-shell :is(button, input, select) { font: inherit; }
+#study-shell button, #study-shell .study-button {
+  border: 1px solid #abb8a2;
+  border-radius: .65rem;
+  padding: .55rem .85rem;
+  min-height: 44px;
+  background: #ecf0e2;
+  color: #263d2c;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+}
+#study-shell .study-primary button { border-color: #e7e5cd; background: #f6ecd4; }
+#study-shell button:disabled { opacity: .55; cursor: default; }
+#study-shell :is(input, select) {
+  min-height: 44px;
+  min-width: 0;
+  max-width: 100%;
+  padding: .45rem .55rem;
+  border: 1px solid #b1aa9b;
+  border-radius: .5rem;
+  background: white;
+  color: #292a23;
+}
+#study-shell .study-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .6rem; margin-block: .8rem; }
+#study-shell label { display: grid; align-content: start; gap: .2rem; }
+#study-shell .study-list { margin: .65rem 0 0; padding: 0; list-style: none; }
+#study-shell .study-list > li { border-top: 1px solid var(--study-line); padding: .85rem 0; }
+#study-shell details + details { margin-top: .65rem; }
+#study-shell summary { cursor: pointer; min-height: 44px; padding: .6rem 0; font-weight: 650; }
+#study-shell .study-clock {
+  display: block;
+  line-height: 1;
+  margin: clamp(1.75rem, 11svh, 6rem) 0 1.2rem;
+  font-family: system-ui, sans-serif;
+  font-size: clamp(3rem, 17vw, 7rem);
+  font-variant-numeric: tabular-nums;
+  font-weight: 450;
+  letter-spacing: -.05em;
+}
+#study-shell .study-focus { text-align: center; }
+#study-shell .study-focus .study-actions { justify-content: center; }
+#study-shell .study-focus .study-actions + .study-actions { margin-top: .65rem; }
+#study-shell .study-family-art { float: right; width: min(32%, 8rem); max-height: 8rem; object-fit: contain; margin: 0 0 .6rem .8rem; }
+#study-shell .study-card::after { content: ''; display: table; clear: both; }
+#study-shell .study-status:empty { display: none; }
+#study-nav { display: none !important; }
+#study-shell { padding-bottom: calc(env(safe-area-inset-bottom) + 28px); }
+
+#reserve-shell #hint { bottom: calc(var(--dock) + 56px); }
+#reserve-tools {
+  position: fixed;
+  z-index: 15;
+  bottom: calc(var(--dock) + 52px);
+  left: 12px;
+  right: 12px;
+  justify-content: center;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  pointer-events: none;
+}
+#reserve-tools button { pointer-events: auto; min-height: 44px; }
+#reserve-tools button[hidden] { display: none; }
+body #wp, body #sp { z-index: 30; }
+body #wp:not(.show), body #sp:not(.show) { visibility: hidden; pointer-events: none; }
+/* notifications sit above every panel, sheet and card */
+.toast { z-index: 1000; }
+
+/* Study pages open over the reserve; this is the way back to it. */
+#study-shell .study-home {
+  display: inline-flex; align-items: center; gap: .35rem;
+  border: 0; background: transparent; color: var(--study-muted);
+  padding: .4rem .2rem; min-height: 44px; font-weight: 650;
+}
+#study-shell .study-settings { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0; }
+#study-shell .study-settings svg { width: 1.35rem !important; height: 1.35rem !important; }
+#study-shell :is(.study-home, .study-settings) svg { width: 1.1rem; height: 1.1rem; }

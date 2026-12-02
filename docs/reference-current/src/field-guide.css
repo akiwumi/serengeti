@@ -1,0 +1,282 @@
+#study-shell {
+  --field-ink: #263a2c;
+  --field-paper: #fbf2df;
+  --field-sage: #dce5ce;
+  --field-rim: #e2d4b8;
+  --field-rust: #ad582e;
+}
+
+#study-shell.field-immersive {
+  bottom: 0;
+  padding: 0;
+  background: linear-gradient(160deg, #f8f0df 0%, #efe3ca 65%, #e8d8ba 100%);
+  color: var(--field-ink);
+}
+
+#study-shell :is(.field-welcome, .field-tour, .field-timer) {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+#study-shell :is(.field-welcome, .field-tour, .field-timer) button {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#study-shell button.field-primary {
+  width: 100%;
+  min-height: 48px;
+  color: #fff9eb;
+  border: 1px solid #293d2d;
+  border-radius: 12px;
+  background: #293d2d;
+}
+
+#study-shell button.field-primary:active { background: #415941; }
+#study-shell button.field-text-button {
+  min-height: 44px;
+  padding: .3rem .1rem;
+  border: 0;
+  background: transparent;
+  color: var(--field-ink);
+}
+#study-shell button.field-text-button:active { color: #80502e; }
+
+.field-welcome {
+  overflow: hidden;
+  margin-bottom: 1rem;
+  border: 1px solid #dacbac;
+  border-radius: 20px;
+  background: var(--field-paper);
+}
+.field-welcome-landscape {
+  position: relative;
+  margin: 0;
+  background: #ddc69b;
+}
+.field-welcome-landscape img {
+  display: block;
+  width: 100%;
+  height: clamp(8.5rem, 27svh, 13rem);
+  object-fit: cover;
+  object-position: 52% 72%;
+}
+.field-welcome-landscape figcaption {
+  position: absolute;
+  bottom: .7rem;
+  left: .85rem;
+  padding: .28rem .55rem;
+  border-radius: 4px;
+  background: #2a3628;
+  color: #fff9eb;
+  font-size: .73rem;
+  font-weight: 650;
+}
+.field-welcome-content { padding: .9rem 1rem .5rem; }
+#study-shell .field-welcome h2 { font-size: 1.7rem; }
+.field-welcome-content .field-text-button { width: 100%; }
+
+.field-tour,
+.field-timer {
+  width: min(100%, 33rem);
+  min-height: 100%;
+  margin-inline: auto;
+  padding: calc(env(safe-area-inset-top) + 10px) max(env(safe-area-inset-right), 16px)
+    calc(env(safe-area-inset-bottom) + 12px) max(env(safe-area-inset-left), 16px);
+}
+.field-tour-toolbar,
+.field-timer-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-height: 44px;
+  margin-bottom: .5rem;
+}
+.field-tour-toolbar { color: #534631; font-size: .86rem; font-weight: 650; }
+.field-tour-progress {
+  display: block;
+  width: 100%;
+  height: 6px;
+  margin: .4rem 0 1.25rem;
+  appearance: none;
+  border: 0;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #ded0b3;
+  color: #456447;
+}
+.field-tour-progress::-webkit-progress-bar { background: #ded0b3; }
+.field-tour-progress::-webkit-progress-value { background: #456447; border-radius: 5px; }
+#study-shell .field-tour h1 { font-size: clamp(1.95rem, 8vw, 2.8rem); margin-bottom: 1.1rem; }
+.field-tour form { display: grid; gap: .75rem; }
+.field-tour-image {
+  justify-self: center;
+  display: block;
+  width: min(100%, 10rem);
+  height: clamp(7rem, 25svh, 13.5rem);
+  object-fit: contain;
+  object-position: bottom center;
+}
+#study-shell .field-tour label[for="field-intention"] { display: block; font-weight: 700; }
+.field-optional { font-weight: 400; color: #625541; }
+#study-shell .field-tour input { font-size: max(16px, 1rem); }
+.field-lengths { display: grid; gap: .55rem; margin: 0; padding: 0; border: 0; min-width: 0; }
+.field-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+#study-shell .field-length {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  min-height: 62px;
+  padding: .45rem .8rem;
+  border: 1px solid #cbbd9e;
+  border-radius: 12px;
+  background: #faf3e3;
+}
+#study-shell .field-length:has(:checked) { border-color: #52714c; background: var(--field-sage); }
+#study-shell .field-length input {
+  width: 20px;
+  min-height: 20px;
+  margin: 0;
+  accent-color: #3e6042;
+  flex: none;
+}
+.field-length strong, .field-length small { display: block; }
+.field-length small { color: #625541; }
+.field-growth {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: end;
+  gap: .25rem;
+  margin: 0;
+  padding: .6rem .5rem .85rem;
+  border-radius: 16px;
+  background: linear-gradient(#e9ead8, #e0c99e);
+  text-align: center;
+}
+.field-growth img { display: block; width: 100%; height: clamp(4.5rem, 20svh, 9.5rem); object-fit: contain; object-position: bottom; }
+.field-growth div:first-child img { height: clamp(3rem, 13svh, 6.5rem); }
+.field-growth div:nth-child(2) img { height: clamp(3.75rem, 17svh, 8rem); }
+.field-growth span { font-size: .77rem; font-weight: 650; overflow-wrap: anywhere; }
+
+.field-timer { display: flex; flex-direction: column; }
+#study-shell .field-timer-toolbar h1 { font-size: 1.23rem; margin: 0; }
+#study-shell .field-timer-toolbar .field-text-button { font-size: .85rem; }
+.field-timer-main { text-align: center; padding-block: .2rem .65rem; }
+.field-dial {
+  --field-elapsed: 0deg;
+  display: grid;
+  place-items: center;
+  width: min(63vw, 32svh, 15.5rem);
+  min-width: min(58vw, 11rem);
+  aspect-ratio: 1;
+  padding: 6px;
+  margin-inline: auto;
+  border-radius: 50%;
+  background: conic-gradient(var(--field-rust) var(--field-elapsed), var(--field-rim) 0);
+  box-shadow: 0 10px 24px #6c4a2118;
+}
+.field-dial-face {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: .22rem;
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fffbf0, #f8eed8);
+}
+.field-dial-face::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 5px;
+  border-radius: inherit;
+  background: repeating-conic-gradient(#9b7952a0 0deg 1deg, transparent 1deg 6deg);
+  mask-image: radial-gradient(circle, transparent 0 64%, #000 65% 68%, transparent 69%);
+}
+.field-dial-label { color: #6e452b; font-size: .78rem; font-weight: 750; }
+.field-countdown {
+  display: block;
+  font: 600 clamp(2.35rem, 13vw, 4.65rem)/1 ui-monospace, Menlo, monospace;
+  letter-spacing: -.08em;
+  font-variant-numeric: tabular-nums;
+}
+.field-dial-duration { font-size: .73rem; font-weight: 650; color: #64503a; }
+#study-shell .field-timer-task {
+  margin: .7rem auto 0;
+  max-width: 28rem;
+  color: #594b38;
+  font-size: .84rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.field-timer-landscape {
+  position: relative;
+  isolation: isolate;
+  flex: 1;
+  min-height: clamp(7.5rem, 23svh, 13rem);
+  max-height: 17rem;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #cdb993;
+  border-radius: 18px 18px 5px 5px;
+  background: #dcca9f;
+}
+.field-timer-landscape img { position: absolute; display: block; }
+.field-timer-valley { inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 54% 83%; }
+.field-timer-ranger, .field-timer-calf { bottom: 8%; object-fit: contain; object-position: bottom; }
+.field-timer-ranger { right: 4%; width: 31%; height: 100%; }
+.field-timer-calf { right: 26%; width: 28%; height: 64%; }
+.field-timer-landscape figcaption {
+  position: absolute;
+  display: grid;
+  gap: .05rem;
+  bottom: .44rem;
+  left: .5rem;
+  max-width: 60%;
+  padding: .22rem .5rem;
+  border-radius: 4px;
+  background: #2a3628;
+  color: #fff9eb;
+  font-size: .69rem;
+  overflow-wrap: anywhere;
+}
+.field-timer-controls { display: grid; gap: .55rem; padding-top: .55rem; }
+#field-timer-sound:empty, #shield-actions:empty { display: none; }
+.field-sound {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .5rem;
+  padding: .22rem .3rem .22rem .65rem;
+  border-top: 1px solid #ccbb98;
+  border-bottom: 1px solid #ccbb98;
+}
+.field-sound strong, .field-sound small { display: block; overflow-wrap: anywhere; }
+.field-sound strong { font-size: .86rem; }
+.field-sound small { color: #65523b; font-size: .7rem; }
+#study-shell .field-sound button {
+  background: #faf3e3;
+  border-color: #cbbd9e;
+  font-size: .78rem;
+}
+.field-timer-buttons { display: flex; gap: .45rem; }
+.field-timer-buttons button { flex: 1; }
+#study-shell button.field-outline {
+  min-height: 48px;
+  border-color: #887651;
+  background: #f7edd7;
+  color: #4b3b28;
+}
+#study-shell button.field-outline:active { background: #e5d7b8; }
